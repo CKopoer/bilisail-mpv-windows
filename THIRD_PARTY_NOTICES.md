@@ -1,0 +1,7 @@
+# BiliSail Windows libmpv distribution
+
+The build wrapper and workflow originate in [BiliSail](https://github.com/CKopoer/BiliSail/tree/fee97f6029a78cd0ffc7f16ec49289cd74c3554e/windows/native/layered) and are distributed under GPL-3.0-only. The processor.h and processor.patch changes to mpv are LGPL-2.1-or-later. Upstream components retain their own licenses.
+
+The [Windows recipe](https://github.com/CKopoer/libmpv-win32-video-cmake/tree/ff27455342b1908224fe10119dd880fa806bceb8) builds [mpv](https://github.com/mpv-player/mpv/tree/1eb941fdb974fe25dc0ac68a33652c145ff41f9d) with GPL disabled and [FFmpeg](https://github.com/FFmpeg/FFmpeg/tree/74e4393595cf2b5857f0da925c4e0dd74ea306e5) with version3 enabled and GPL and nonfree disabled. The combined library includes LGPL-3.0-or-later components. The x64 build uses headers from [ANGLE](https://github.com/CKopoer/media-kit/releases/tag/native-2026-11-07) under its BSD-style license.
+
+Each ZIP contains the SDK, the build configuration, source revisions, LGPL texts and dependency notices in provenance. The static dependencies and cross compilers come from the [BtbN FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds) LGPL container images pinned by digest in the workflow and provenance/build-image. The shared source.tar.gz contains the patched mpv and FFmpeg trees before configuration, the recipe scripts and patches. See the tagged repository for the wrapper, verification script and rebuild instructions. The sources in the archive already contain the patches.
